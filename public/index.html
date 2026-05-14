@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForeFlight Mock Telemetry</title>
+    <link href="https://unpkg.com/maplibre-gl@4.3.2/dist/maplibre-gl.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="map"></div>
+    <div id="controls">
+        <h3>Mock Telemetry</h3>
+        <div class="control-group">
+            <label>Heading: <span id="hdg-val">270</span>°</label>
+            <input type="range" id="hdg" min="0" max="359" value="270">
+        </div>
+        <div class="control-group">
+            <label>Altitude: <span id="alt-val">1500</span>m</label>
+            <input type="range" id="alt" min="0" max="15000" step="10" value="1500">
+        </div>
+        <div class="control-group">
+            <label>Speed: <span id="spd-val">77</span>m/s</label>
+            <input type="range" id="spd" min="0" max="300" step="1" value="77">
+        </div>
+        <div class="info">
+            <p>Drag the plane to move it.</p>
+            <p id="status">Disconnected</p>
+        </div>
+    </div>
+    <script src="https://unpkg.com/maplibre-gl@4.3.2/dist/maplibre-gl.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
